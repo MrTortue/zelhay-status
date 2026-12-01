@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T13:38:32+00:00",
+ "generated_at": "2026-12-01T13:43:32+00:00",
  "sla_target": 99.9,
  "confirm_failures": 2,
  "groups": [
@@ -12,9 +12,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1796132313,
+      "ts": 1796132613,
       "ok": true,
-      "ms": 543,
+      "ms": 693,
       "err": null,
       "via": "http",
       "tls_days_left": 78
@@ -25,7 +25,7 @@
       "30d": 99.887,
       "90d": 99.735
      },
-     "avg_ms_24h": 697
+     "avg_ms_24h": 698
     },
     {
      "id": "web-web",
@@ -33,9 +33,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1796132313,
+      "ts": 1796132613,
       "ok": true,
-      "ms": 551,
+      "ms": 668,
       "err": null,
       "via": "http",
       "tls_days_left": 78
@@ -46,7 +46,7 @@
       "30d": 99.811,
       "90d": 99.691
      },
-     "avg_ms_24h": 698
+     "avg_ms_24h": 699
     },
     {
      "id": "web-game",
@@ -54,9 +54,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1796132313,
+      "ts": 1796132613,
       "ok": true,
-      "ms": 672,
+      "ms": 1345,
       "err": null,
       "via": "http",
       "tls_days_left": 78
@@ -67,7 +67,7 @@
       "30d": 99.735,
       "90d": 99.647
      },
-     "avg_ms_24h": 921
+     "avg_ms_24h": 923
     },
     {
      "id": "web-console",
@@ -75,9 +75,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1796132313,
+      "ts": 1796132613,
       "ok": true,
-      "ms": 671,
+      "ms": 643,
       "err": null,
       "via": "http",
       "tls_days_left": 78
@@ -88,7 +88,7 @@
       "30d": 99.887,
       "90d": 99.735
      },
-     "avg_ms_24h": 919
+     "avg_ms_24h": 918
     }
    ]
   },
@@ -101,9 +101,9 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1796132365,
+      "ts": 1796132665,
       "ok": true,
-      "ms": 94,
+      "ms": 89,
       "err": null,
       "via": "ping→tcp_any"
      },
@@ -121,9 +121,9 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1796132365,
+      "ts": 1796132665,
       "ok": true,
-      "ms": 119,
+      "ms": 120,
       "err": null,
       "via": "ping→tcp_any"
      },
@@ -131,7 +131,7 @@
       "24h": 100.0,
       "7d": 99.948,
       "30d": 99.937,
-      "90d": 99.786
+      "90d": 99.787
      },
      "avg_ms_24h": 141
     },
@@ -141,9 +141,9 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1796132365,
+      "ts": 1796132665,
       "ok": true,
-      "ms": 112,
+      "ms": 106,
       "err": null,
       "via": "ping→tcp_any"
      },
@@ -161,9 +161,9 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1796132349,
+      "ts": 1796132649,
       "ok": true,
-      "ms": 116,
+      "ms": 115,
       "err": null,
       "via": "ping→tcp_any"
      },
@@ -181,9 +181,9 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1796132349,
+      "ts": 1796132649,
       "ok": true,
-      "ms": 114,
+      "ms": 120,
       "err": null,
       "via": "ping→tcp_any"
      },
@@ -203,6 +203,6 @@
   "24h": 100.0,
   "7d": 99.931,
   "30d": 99.891,
-  "90d": 99.656
+  "90d": 99.657
  }
 }

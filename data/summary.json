@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T19:37:30+00:00",
+ "generated_at": "2026-12-16T19:42:31+00:00",
  "sla_target": 99.9,
  "confirm_failures": 2,
  "groups": [
@@ -12,19 +12,19 @@
      "type": "http",
      "status": "down",
      "last": {
-      "ts": 1797449888,
+      "ts": 1797450189,
       "ok": false,
       "ms": null,
       "err": "URLError: <urlopen error timed out>",
       "via": "http"
      },
      "uptime": {
-      "24h": 84.321,
-      "7d": 94.731,
-      "30d": 99.192,
-      "90d": 99.495
+      "24h": 83.972,
+      "7d": 94.622,
+      "30d": 99.177,
+      "90d": 99.489
      },
-     "avg_ms_24h": 716
+     "avg_ms_24h": 717
     },
     {
      "id": "web-web",
@@ -32,17 +32,17 @@
      "type": "http",
      "status": "down",
      "last": {
-      "ts": 1797449888,
+      "ts": 1797450189,
       "ok": false,
       "ms": null,
       "err": "URLError: <urlopen error timed out>",
       "via": "http"
      },
      "uptime": {
-      "24h": 84.321,
-      "7d": 94.731,
-      "30d": 99.102,
-      "90d": 99.458
+      "24h": 83.972,
+      "7d": 94.622,
+      "30d": 99.087,
+      "90d": 99.452
      },
      "avg_ms_24h": 705
     },
@@ -52,17 +52,17 @@
      "type": "http",
      "status": "down",
      "last": {
-      "ts": 1797449888,
+      "ts": 1797450189,
       "ok": false,
       "ms": null,
       "err": "URLError: <urlopen error timed out>",
       "via": "http"
      },
      "uptime": {
-      "24h": 84.321,
-      "7d": 94.731,
-      "30d": 99.012,
-      "90d": 99.422
+      "24h": 83.972,
+      "7d": 94.622,
+      "30d": 98.997,
+      "90d": 99.415
      },
      "avg_ms_24h": 940
     },
@@ -72,17 +72,17 @@
      "type": "http",
      "status": "down",
      "last": {
-      "ts": 1797449888,
+      "ts": 1797450189,
       "ok": false,
       "ms": null,
       "err": "URLError: <urlopen error timed out>",
       "via": "http"
      },
      "uptime": {
-      "24h": 84.321,
-      "7d": 94.731,
-      "30d": 99.192,
-      "90d": 99.495
+      "24h": 83.972,
+      "7d": 94.622,
+      "30d": 99.177,
+      "90d": 99.489
      },
      "avg_ms_24h": 934
     }
@@ -97,15 +97,15 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797449904,
+      "ts": 1797450204,
       "ok": true,
-      "ms": 125,
+      "ms": 124,
       "err": null,
       "via": "ping→tcp_any"
      },
      "uptime": {
       "24h": 100.0,
-      "7d": 99.656,
+      "7d": 99.657,
       "30d": 99.91,
       "90d": 99.815
      },
@@ -117,15 +117,15 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797449904,
+      "ts": 1797450204,
       "ok": true,
-      "ms": 131,
+      "ms": 142,
       "err": null,
       "via": "ping→tcp_any"
      },
      "uptime": {
       "24h": 98.606,
-      "7d": 99.313,
+      "7d": 99.314,
       "30d": 99.82,
       "90d": 99.778
      },
@@ -137,16 +137,16 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797449904,
+      "ts": 1797450204,
       "ok": true,
-      "ms": 140,
+      "ms": 138,
       "err": null,
       "via": "ping→tcp_any"
      },
      "uptime": {
       "24h": 97.909,
-      "7d": 99.084,
-      "30d": 99.79,
+      "7d": 99.085,
+      "30d": 99.791,
       "90d": 99.065
      },
      "avg_ms_24h": 303
@@ -157,15 +157,15 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797449888,
+      "ts": 1797450188,
       "ok": true,
-      "ms": 139,
+      "ms": 134,
       "err": null,
       "via": "ping→tcp_any"
      },
      "uptime": {
       "24h": 100.0,
-      "7d": 99.656,
+      "7d": 99.657,
       "30d": 99.865,
       "90d": 99.797
      },
@@ -177,15 +177,15 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797449888,
+      "ts": 1797450188,
       "ok": true,
-      "ms": 128,
+      "ms": 133,
       "err": null,
       "via": "ping→tcp_any"
      },
      "uptime": {
       "24h": 100.0,
-      "7d": 99.656,
+      "7d": 99.657,
       "30d": 99.865,
       "90d": 99.797
      },
@@ -196,9 +196,9 @@
  ],
  "overall": "down",
  "global_uptime": {
-  "24h": 92.644,
-  "7d": 97.365,
-  "30d": 99.528,
-  "90d": 99.569
+  "24h": 92.489,
+  "7d": 97.318,
+  "30d": 99.521,
+  "90d": 99.566
  }
 }

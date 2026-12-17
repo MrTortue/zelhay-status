@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T10:53:49+00:00",
+ "generated_at": "2026-12-17T10:58:49+00:00",
  "sla_target": 99.9,
  "confirm_failures": 2,
  "groups": [
@@ -10,17 +10,18 @@
      "id": "web-site",
      "name": "zelhay-host.fr",
      "type": "http",
-     "status": "down",
+     "status": "up",
      "last": {
-      "ts": 1797504866,
-      "ok": false,
-      "ms": null,
-      "err": "URLError: <urlopen error timed out>",
-      "via": "http"
+      "ts": 1797505130,
+      "ok": true,
+      "ms": 582,
+      "err": null,
+      "via": "http",
+      "tls_days_left": 62
      },
      "uptime": {
       "24h": 20.833,
-      "7d": 78.294,
+      "7d": 78.314,
       "30d": 96.468,
       "90d": 98.387
      },
@@ -30,61 +31,64 @@
      "id": "web-web",
      "name": "web.zelhay-host.fr",
      "type": "http",
-     "status": "down",
+     "status": "up",
      "last": {
-      "ts": 1797504867,
-      "ok": false,
-      "ms": null,
-      "err": "URLError: <urlopen error timed out>",
-      "via": "http"
+      "ts": 1797505130,
+      "ok": true,
+      "ms": 583,
+      "err": null,
+      "via": "http",
+      "tls_days_left": 62
      },
      "uptime": {
       "24h": 20.833,
-      "7d": 78.294,
+      "7d": 78.314,
       "30d": 96.378,
       "90d": 98.351
      },
-     "avg_ms_24h": 658
+     "avg_ms_24h": 653
     },
     {
      "id": "web-game",
      "name": "game.zelhay-host.fr",
      "type": "http",
-     "status": "down",
+     "status": "up",
      "last": {
-      "ts": 1797504867,
-      "ok": false,
-      "ms": null,
-      "err": "URLError: <urlopen error timed out>",
-      "via": "http"
+      "ts": 1797505130,
+      "ok": true,
+      "ms": 772,
+      "err": null,
+      "via": "http",
+      "tls_days_left": 62
      },
      "uptime": {
       "24h": 20.833,
-      "7d": 78.294,
+      "7d": 78.314,
       "30d": 96.289,
       "90d": 98.314
      },
-     "avg_ms_24h": 853
+     "avg_ms_24h": 852
     },
     {
      "id": "web-console",
      "name": "console.zelhay-host.fr",
      "type": "http",
-     "status": "down",
+     "status": "up",
      "last": {
-      "ts": 1797504867,
-      "ok": false,
-      "ms": null,
-      "err": "URLError: <urlopen error timed out>",
-      "via": "http"
+      "ts": 1797505130,
+      "ok": true,
+      "ms": 752,
+      "err": null,
+      "via": "http",
+      "tls_days_left": 62
      },
      "uptime": {
       "24h": 20.833,
-      "7d": 78.294,
+      "7d": 78.314,
       "30d": 96.468,
       "90d": 98.387
      },
-     "avg_ms_24h": 837
+     "avg_ms_24h": 835
     }
    ]
   },
@@ -97,9 +101,9 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797504882,
+      "ts": 1797505182,
       "ok": true,
-      "ms": 157,
+      "ms": 94,
       "err": null,
       "via": "ping→tcp_any"
      },
@@ -117,15 +121,15 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797504882,
+      "ts": 1797505182,
       "ok": true,
-      "ms": 168,
+      "ms": 103,
       "err": null,
       "via": "ping→tcp_any"
      },
      "uptime": {
       "24h": 97.222,
-      "7d": 99.052,
+      "7d": 99.053,
       "30d": 99.776,
       "90d": 99.757
      },
@@ -137,9 +141,9 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797504882,
+      "ts": 1797505182,
       "ok": true,
-      "ms": 167,
+      "ms": 109,
       "err": null,
       "via": "ping→tcp_any"
      },
@@ -157,9 +161,9 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797504866,
+      "ts": 1797505166,
       "ok": true,
-      "ms": 168,
+      "ms": 112,
       "err": null,
       "via": "ping→tcp_any"
      },
@@ -177,15 +181,15 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797504866,
+      "ts": 1797505166,
       "ok": true,
-      "ms": 167,
+      "ms": 112,
       "err": null,
       "via": "ping→tcp_any"
      },
      "uptime": {
       "24h": 99.306,
-      "7d": 99.526,
+      "7d": 99.527,
       "30d": 99.85,
       "90d": 99.787
      },
@@ -194,10 +198,10 @@
    ]
   }
  ],
- "overall": "down",
+ "overall": "up",
  "global_uptime": {
   "24h": 64.429,
-  "7d": 90.048,
+  "7d": 90.057,
   "30d": 98.315,
   "90d": 99.075
  }

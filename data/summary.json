@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T00:34:25+00:00",
+ "generated_at": "2026-12-17T00:39:15+00:00",
  "sla_target": 99.9,
  "confirm_failures": 2,
  "groups": [
@@ -12,17 +12,17 @@
      "type": "http",
      "status": "down",
      "last": {
-      "ts": 1797467702,
+      "ts": 1797467993,
       "ok": false,
       "ms": null,
       "err": "URLError: <urlopen error timed out>",
       "via": "http"
      },
      "uptime": {
-      "24h": 63.763,
-      "7d": 88.734,
-      "30d": 98.309,
-      "90d": 99.135
+      "24h": 63.415,
+      "7d": 88.639,
+      "30d": 98.294,
+      "90d": 99.129
      },
      "avg_ms_24h": 728
     },
@@ -32,17 +32,17 @@
      "type": "http",
      "status": "down",
      "last": {
-      "ts": 1797467702,
+      "ts": 1797467992,
       "ok": false,
       "ms": null,
       "err": "URLError: <urlopen error timed out>",
       "via": "http"
      },
      "uptime": {
-      "24h": 63.763,
-      "7d": 88.734,
-      "30d": 98.219,
-      "90d": 99.099
+      "24h": 63.415,
+      "7d": 88.639,
+      "30d": 98.204,
+      "90d": 99.093
      },
      "avg_ms_24h": 711
     },
@@ -52,19 +52,19 @@
      "type": "http",
      "status": "down",
      "last": {
-      "ts": 1797467702,
+      "ts": 1797467993,
       "ok": false,
       "ms": null,
       "err": "URLError: <urlopen error timed out>",
       "via": "http"
      },
      "uptime": {
-      "24h": 63.763,
-      "7d": 88.734,
-      "30d": 98.129,
-      "90d": 99.062
+      "24h": 63.415,
+      "7d": 88.639,
+      "30d": 98.114,
+      "90d": 99.056
      },
-     "avg_ms_24h": 936
+     "avg_ms_24h": 937
     },
     {
      "id": "web-console",
@@ -72,19 +72,19 @@
      "type": "http",
      "status": "down",
      "last": {
-      "ts": 1797467702,
+      "ts": 1797467993,
       "ok": false,
       "ms": null,
       "err": "URLError: <urlopen error timed out>",
       "via": "http"
      },
      "uptime": {
-      "24h": 63.763,
-      "7d": 88.734,
-      "30d": 98.309,
-      "90d": 99.135
+      "24h": 63.415,
+      "7d": 88.639,
+      "30d": 98.294,
+      "90d": 99.129
      },
-     "avg_ms_24h": 930
+     "avg_ms_24h": 929
     }
    ]
   },
@@ -97,11 +97,11 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797467665,
+      "ts": 1797468008,
       "ok": true,
-      "ms": 135,
+      "ms": 87,
       "err": null,
-      "via": "ping"
+      "via": "ping→tcp_any"
      },
      "uptime": {
       "24h": 100.0,
@@ -117,15 +117,15 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797467665,
+      "ts": 1797468008,
       "ok": true,
-      "ms": 151,
+      "ms": 107,
       "err": null,
-      "via": "ping"
+      "via": "ping→tcp_any"
      },
      "uptime": {
       "24h": 97.213,
-      "7d": 98.927,
+      "7d": 98.928,
       "30d": 99.761,
       "90d": 99.755
      },
@@ -137,15 +137,15 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797467665,
+      "ts": 1797468008,
       "ok": true,
-      "ms": 151,
+      "ms": 108,
       "err": null,
-      "via": "ping"
+      "via": "ping→tcp_any"
      },
      "uptime": {
       "24h": 97.909,
-      "7d": 99.142,
+      "7d": 99.143,
       "30d": 99.791,
       "90d": 99.068
      },
@@ -157,11 +157,11 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797467665,
+      "ts": 1797467992,
       "ok": true,
-      "ms": 151,
+      "ms": 109,
       "err": null,
-      "via": "ping"
+      "via": "ping→tcp_any"
      },
      "uptime": {
       "24h": 100.0,
@@ -177,11 +177,11 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797467665,
+      "ts": 1797467992,
       "ok": true,
-      "ms": 149,
+      "ms": 112,
       "err": null,
-      "via": "ping"
+      "via": "ping→tcp_any"
      },
      "uptime": {
       "24h": 100.0,
@@ -196,9 +196,9 @@
  ],
  "overall": "down",
  "global_uptime": {
-  "24h": 83.353,
-  "7d": 94.671,
-  "30d": 99.129,
-  "90d": 99.407
+  "24h": 83.198,
+  "7d": 94.629,
+  "30d": 99.122,
+  "90d": 99.405
  }
 }

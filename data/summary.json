@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T08:53:07+00:00",
+ "generated_at": "2026-12-17T08:58:05+00:00",
  "sla_target": 99.9,
  "confirm_failures": 2,
  "groups": [
@@ -12,19 +12,19 @@
      "type": "http",
      "status": "down",
      "last": {
-      "ts": 1797497625,
+      "ts": 1797497922,
       "ok": false,
       "ms": null,
       "err": "URLError: <urlopen error timed out>",
       "via": "http"
      },
      "uptime": {
-      "24h": 29.167,
-      "7d": 80.116,
-      "30d": 96.828,
-      "90d": 98.531
+      "24h": 28.819,
+      "7d": 80.039,
+      "30d": 96.813,
+      "90d": 98.525
      },
-     "avg_ms_24h": 733
+     "avg_ms_24h": 735
     },
     {
      "id": "web-web",
@@ -32,19 +32,19 @@
      "type": "http",
      "status": "down",
      "last": {
-      "ts": 1797497625,
+      "ts": 1797497923,
       "ok": false,
       "ms": null,
       "err": "URLError: <urlopen error timed out>",
       "via": "http"
      },
      "uptime": {
-      "24h": 29.167,
-      "7d": 80.116,
-      "30d": 96.738,
-      "90d": 98.495
+      "24h": 28.819,
+      "7d": 80.039,
+      "30d": 96.723,
+      "90d": 98.489
      },
-     "avg_ms_24h": 718
+     "avg_ms_24h": 721
     },
     {
      "id": "web-game",
@@ -52,19 +52,19 @@
      "type": "http",
      "status": "down",
      "last": {
-      "ts": 1797497625,
+      "ts": 1797497923,
       "ok": false,
       "ms": null,
       "err": "URLError: <urlopen error timed out>",
       "via": "http"
      },
      "uptime": {
-      "24h": 29.167,
-      "7d": 80.116,
-      "30d": 96.648,
-      "90d": 98.458
+      "24h": 28.819,
+      "7d": 80.039,
+      "30d": 96.633,
+      "90d": 98.452
      },
-     "avg_ms_24h": 926
+     "avg_ms_24h": 930
     },
     {
      "id": "web-console",
@@ -72,19 +72,19 @@
      "type": "http",
      "status": "down",
      "last": {
-      "ts": 1797497625,
+      "ts": 1797497923,
       "ok": false,
       "ms": null,
       "err": "URLError: <urlopen error timed out>",
       "via": "http"
      },
      "uptime": {
-      "24h": 29.167,
-      "7d": 80.116,
-      "30d": 96.828,
-      "90d": 98.531
+      "24h": 28.819,
+      "7d": 80.039,
+      "30d": 96.813,
+      "90d": 98.525
      },
-     "avg_ms_24h": 914
+     "avg_ms_24h": 918
     }
    ]
   },
@@ -97,9 +97,9 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797497640,
+      "ts": 1797497938,
       "ok": true,
-      "ms": 114,
+      "ms": 115,
       "err": null,
       "via": "ping→tcp_any"
      },
@@ -117,19 +117,19 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797497640,
+      "ts": 1797497938,
       "ok": true,
-      "ms": 145,
+      "ms": 140,
       "err": null,
       "via": "ping→tcp_any"
      },
      "uptime": {
       "24h": 97.222,
-      "7d": 99.03,
+      "7d": 99.031,
       "30d": 99.776,
       "90d": 99.756
      },
-     "avg_ms_24h": 353
+     "avg_ms_24h": 354
     },
     {
      "id": "ip-87-76-211-103",
@@ -137,15 +137,15 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797497640,
+      "ts": 1797497938,
       "ok": true,
-      "ms": 145,
+      "ms": 140,
       "err": null,
       "via": "ping→tcp_any"
      },
      "uptime": {
       "24h": 97.917,
-      "7d": 99.224,
+      "7d": 99.225,
       "30d": 99.805,
       "90d": 99.074
      },
@@ -157,9 +157,9 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797497624,
+      "ts": 1797497922,
       "ok": true,
-      "ms": 130,
+      "ms": 137,
       "err": null,
       "via": "ping→tcp_any"
      },
@@ -177,9 +177,9 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797497624,
+      "ts": 1797497922,
       "ok": true,
-      "ms": 147,
+      "ms": 127,
       "err": null,
       "via": "ping→tcp_any"
      },
@@ -196,9 +196,9 @@
  ],
  "overall": "down",
  "global_uptime": {
-  "24h": 67.979,
-  "7d": 90.872,
-  "30d": 98.479,
-  "90d": 99.14
+  "24h": 67.824,
+  "7d": 90.838,
+  "30d": 98.472,
+  "90d": 99.137
  }
 }

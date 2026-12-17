@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T01:33:06+00:00",
+ "generated_at": "2026-12-17T01:38:02+00:00",
  "sla_target": 99.9,
  "confirm_failures": 2,
  "groups": [
@@ -12,19 +12,19 @@
      "type": "http",
      "status": "down",
      "last": {
-      "ts": 1797471224,
+      "ts": 1797471520,
       "ok": false,
       "ms": null,
       "err": "URLError: <urlopen error timed out>",
       "via": "http"
      },
      "uptime": {
-      "24h": 59.582,
-      "7d": 87.606,
-      "30d": 98.129,
-      "90d": 99.062
+      "24h": 59.233,
+      "7d": 87.513,
+      "30d": 98.114,
+      "90d": 99.056
      },
-     "avg_ms_24h": 722
+     "avg_ms_24h": 723
     },
     {
      "id": "web-web",
@@ -32,19 +32,19 @@
      "type": "http",
      "status": "down",
      "last": {
-      "ts": 1797471224,
+      "ts": 1797471519,
       "ok": false,
       "ms": null,
       "err": "URLError: <urlopen error timed out>",
       "via": "http"
      },
      "uptime": {
-      "24h": 59.582,
-      "7d": 87.606,
-      "30d": 98.04,
-      "90d": 99.026
+      "24h": 59.233,
+      "7d": 87.513,
+      "30d": 98.025,
+      "90d": 99.02
      },
-     "avg_ms_24h": 707
+     "avg_ms_24h": 708
     },
     {
      "id": "web-game",
@@ -52,19 +52,19 @@
      "type": "http",
      "status": "down",
      "last": {
-      "ts": 1797471224,
+      "ts": 1797471520,
       "ok": false,
       "ms": null,
       "err": "URLError: <urlopen error timed out>",
       "via": "http"
      },
      "uptime": {
-      "24h": 59.582,
-      "7d": 87.606,
-      "30d": 97.95,
-      "90d": 98.989
+      "24h": 59.233,
+      "7d": 87.513,
+      "30d": 97.935,
+      "90d": 98.983
      },
-     "avg_ms_24h": 928
+     "avg_ms_24h": 931
     },
     {
      "id": "web-console",
@@ -72,19 +72,19 @@
      "type": "http",
      "status": "down",
      "last": {
-      "ts": 1797471224,
+      "ts": 1797471520,
       "ok": false,
       "ms": null,
       "err": "URLError: <urlopen error timed out>",
       "via": "http"
      },
      "uptime": {
-      "24h": 59.582,
-      "7d": 87.606,
-      "30d": 98.129,
-      "90d": 99.062
+      "24h": 59.233,
+      "7d": 87.513,
+      "30d": 98.114,
+      "90d": 99.056
      },
-     "avg_ms_24h": 920
+     "avg_ms_24h": 922
     }
    ]
   },
@@ -97,19 +97,19 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797471239,
+      "ts": 1797471535,
       "ok": true,
-      "ms": 123,
+      "ms": 83,
       "err": null,
       "via": "ping→tcp_any"
      },
      "uptime": {
       "24h": 100.0,
-      "7d": 99.682,
+      "7d": 99.683,
       "30d": 99.91,
       "90d": 99.816
      },
-     "avg_ms_24h": 119
+     "avg_ms_24h": 118
     },
     {
      "id": "ip-87-76-211-101",
@@ -117,19 +117,19 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797471239,
+      "ts": 1797471535,
       "ok": true,
-      "ms": 139,
+      "ms": 110,
       "err": null,
       "via": "ping→tcp_any"
      },
      "uptime": {
-      "24h": 97.213,
-      "7d": 98.941,
+      "24h": 97.222,
+      "7d": 98.942,
       "30d": 99.761,
       "90d": 99.755
      },
-     "avg_ms_24h": 355
+     "avg_ms_24h": 354
     },
     {
      "id": "ip-87-76-211-103",
@@ -137,19 +137,19 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797471239,
+      "ts": 1797471535,
       "ok": true,
-      "ms": 138,
+      "ms": 103,
       "err": null,
       "via": "ping→tcp_any"
      },
      "uptime": {
-      "24h": 97.909,
+      "24h": 97.917,
       "7d": 99.153,
       "30d": 99.79,
       "90d": 99.069
      },
-     "avg_ms_24h": 301
+     "avg_ms_24h": 300
     },
     {
      "id": "ip-87-76-211-105",
@@ -157,15 +157,15 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797471223,
+      "ts": 1797471519,
       "ok": true,
-      "ms": 139,
+      "ms": 100,
       "err": null,
       "via": "ping→tcp_any"
      },
      "uptime": {
       "24h": 100.0,
-      "7d": 99.682,
+      "7d": 99.683,
       "30d": 99.865,
       "90d": 99.798
      },
@@ -177,28 +177,28 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797471223,
+      "ts": 1797471519,
       "ok": true,
-      "ms": 142,
+      "ms": 101,
       "err": null,
       "via": "ping→tcp_any"
      },
      "uptime": {
       "24h": 100.0,
-      "7d": 99.682,
+      "7d": 99.683,
       "30d": 99.865,
       "90d": 99.798
      },
-     "avg_ms_24h": 137
+     "avg_ms_24h": 136
     }
    ]
   }
  ],
  "overall": "down",
  "global_uptime": {
-  "24h": 81.494,
-  "7d": 94.174,
-  "30d": 99.049,
-  "90d": 99.375
+  "24h": 81.341,
+  "7d": 94.133,
+  "30d": 99.042,
+  "90d": 99.372
  }
 }

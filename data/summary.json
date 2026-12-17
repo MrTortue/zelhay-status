@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T02:28:25+00:00",
+ "generated_at": "2026-12-17T02:33:21+00:00",
  "sla_target": 99.9,
  "confirm_failures": 2,
  "groups": [
@@ -12,19 +12,19 @@
      "type": "http",
      "status": "down",
      "last": {
-      "ts": 1797474543,
+      "ts": 1797474838,
       "ok": false,
       "ms": null,
       "err": "URLError: <urlopen error timed out>",
       "via": "http"
      },
      "uptime": {
-      "24h": 55.749,
-      "7d": 86.597,
-      "30d": 97.965,
-      "90d": 98.996
+      "24h": 55.401,
+      "7d": 86.506,
+      "30d": 97.95,
+      "90d": 98.99
      },
-     "avg_ms_24h": 726
+     "avg_ms_24h": 727
     },
     {
      "id": "web-web",
@@ -32,19 +32,19 @@
      "type": "http",
      "status": "down",
      "last": {
-      "ts": 1797474543,
+      "ts": 1797474838,
       "ok": false,
       "ms": null,
       "err": "URLError: <urlopen error timed out>",
       "via": "http"
      },
      "uptime": {
-      "24h": 55.749,
-      "7d": 86.597,
-      "30d": 97.875,
-      "90d": 98.959
+      "24h": 55.401,
+      "7d": 86.506,
+      "30d": 97.86,
+      "90d": 98.953
      },
-     "avg_ms_24h": 709
+     "avg_ms_24h": 710
     },
     {
      "id": "web-game",
@@ -52,17 +52,17 @@
      "type": "http",
      "status": "down",
      "last": {
-      "ts": 1797474543,
+      "ts": 1797474838,
       "ok": false,
       "ms": null,
       "err": "URLError: <urlopen error timed out>",
       "via": "http"
      },
      "uptime": {
-      "24h": 55.749,
-      "7d": 86.597,
-      "30d": 97.785,
-      "90d": 98.922
+      "24h": 55.401,
+      "7d": 86.506,
+      "30d": 97.77,
+      "90d": 98.916
      },
      "avg_ms_24h": 930
     },
@@ -72,19 +72,19 @@
      "type": "http",
      "status": "down",
      "last": {
-      "ts": 1797474543,
+      "ts": 1797474838,
       "ok": false,
       "ms": null,
       "err": "URLError: <urlopen error timed out>",
       "via": "http"
      },
      "uptime": {
-      "24h": 55.749,
-      "7d": 86.597,
-      "30d": 97.965,
-      "90d": 98.996
+      "24h": 55.401,
+      "7d": 86.506,
+      "30d": 97.95,
+      "90d": 98.99
      },
-     "avg_ms_24h": 919
+     "avg_ms_24h": 920
     }
    ]
   },
@@ -97,9 +97,9 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797474558,
+      "ts": 1797474854,
       "ok": true,
-      "ms": 120,
+      "ms": 83,
       "err": null,
       "via": "ping→tcp_any"
      },
@@ -109,7 +109,7 @@
       "30d": 99.91,
       "90d": 99.816
      },
-     "avg_ms_24h": 119
+     "avg_ms_24h": 118
     },
     {
      "id": "ip-87-76-211-101",
@@ -117,15 +117,15 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797474558,
+      "ts": 1797474854,
       "ok": true,
-      "ms": 153,
+      "ms": 114,
       "err": null,
       "via": "ping→tcp_any"
      },
      "uptime": {
       "24h": 97.222,
-      "7d": 98.953,
+      "7d": 98.954,
       "30d": 99.761,
       "90d": 99.755
      },
@@ -137,15 +137,15 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797474558,
+      "ts": 1797474854,
       "ok": true,
-      "ms": 142,
+      "ms": 100,
       "err": null,
       "via": "ping→tcp_any"
      },
      "uptime": {
       "24h": 97.917,
-      "7d": 99.162,
+      "7d": 99.163,
       "30d": 99.79,
       "90d": 99.069
      },
@@ -157,9 +157,9 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797474542,
+      "ts": 1797474838,
       "ok": true,
-      "ms": 146,
+      "ms": 104,
       "err": null,
       "via": "ping→tcp_any"
      },
@@ -177,9 +177,9 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797474542,
+      "ts": 1797474838,
       "ok": true,
-      "ms": 131,
+      "ms": 114,
       "err": null,
       "via": "ping→tcp_any"
      },
@@ -196,9 +196,9 @@
  ],
  "overall": "down",
  "global_uptime": {
-  "24h": 79.793,
-  "7d": 93.729,
-  "30d": 98.976,
-  "90d": 99.345
+  "24h": 79.638,
+  "7d": 93.689,
+  "30d": 98.969,
+  "90d": 99.343
  }
 }

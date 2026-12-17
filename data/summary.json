@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:34:47+00:00",
+ "generated_at": "2026-12-17T13:40:01+00:00",
  "sla_target": 99.9,
  "confirm_failures": 2,
  "groups": [
@@ -12,20 +12,20 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1797514488,
+      "ts": 1797514802,
       "ok": true,
-      "ms": 573,
+      "ms": 811,
       "err": null,
       "via": "http",
       "tls_days_left": 62
      },
      "uptime": {
       "24h": 20.833,
-      "7d": 78.933,
+      "7d": 78.952,
       "30d": 96.468,
-      "90d": 98.39
+      "90d": 98.391
      },
-     "avg_ms_24h": 651
+     "avg_ms_24h": 657
     },
     {
      "id": "web-web",
@@ -33,20 +33,20 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1797514488,
+      "ts": 1797514802,
       "ok": true,
-      "ms": 555,
+      "ms": 796,
       "err": null,
       "via": "http",
       "tls_days_left": 62
      },
      "uptime": {
       "24h": 20.833,
-      "7d": 78.933,
+      "7d": 78.952,
       "30d": 96.378,
       "90d": 98.354
      },
-     "avg_ms_24h": 650
+     "avg_ms_24h": 654
     },
     {
      "id": "web-game",
@@ -54,20 +54,20 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1797514488,
+      "ts": 1797514802,
       "ok": true,
-      "ms": 577,
+      "ms": 848,
       "err": null,
       "via": "http",
       "tls_days_left": 62
      },
      "uptime": {
       "24h": 20.833,
-      "7d": 78.933,
+      "7d": 78.952,
       "30d": 96.289,
       "90d": 98.318
      },
-     "avg_ms_24h": 871
+     "avg_ms_24h": 875
     },
     {
      "id": "web-console",
@@ -75,20 +75,20 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1797514488,
+      "ts": 1797514802,
       "ok": true,
-      "ms": 636,
+      "ms": 1013,
       "err": null,
       "via": "http",
       "tls_days_left": 62
      },
      "uptime": {
       "24h": 20.833,
-      "7d": 78.933,
+      "7d": 78.952,
       "30d": 96.468,
-      "90d": 98.39
+      "90d": 98.391
      },
-     "avg_ms_24h": 869
+     "avg_ms_24h": 875
     }
    ]
   },
@@ -101,11 +101,11 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797514540,
+      "ts": 1797514801,
       "ok": true,
-      "ms": 92,
+      "ms": 142,
       "err": null,
-      "via": "ping→tcp_any"
+      "via": "ping"
      },
      "uptime": {
       "24h": 100.0,
@@ -121,15 +121,15 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797514540,
+      "ts": 1797514801,
       "ok": true,
-      "ms": 109,
+      "ms": 157,
       "err": null,
-      "via": "ping→tcp_any"
+      "via": "ping"
      },
      "uptime": {
       "24h": 97.222,
-      "7d": 99.08,
+      "7d": 99.081,
       "30d": 99.776,
       "90d": 99.757
      },
@@ -141,15 +141,15 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797514540,
+      "ts": 1797514801,
       "ok": true,
-      "ms": 99,
+      "ms": 152,
       "err": null,
-      "via": "ping→tcp_any"
+      "via": "ping"
      },
      "uptime": {
       "24h": 100.0,
-      "7d": 99.264,
+      "7d": 99.265,
       "30d": 99.805,
       "90d": 99.077
      },
@@ -161,11 +161,11 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797514524,
+      "ts": 1797514801,
       "ok": true,
-      "ms": 107,
+      "ms": 150,
       "err": null,
-      "via": "ping→tcp_any"
+      "via": "ping"
      },
      "uptime": {
       "24h": 100.0,
@@ -173,7 +173,7 @@
       "30d": 99.88,
       "90d": 99.8
      },
-     "avg_ms_24h": 135
+     "avg_ms_24h": 136
     },
     {
      "id": "ip-87-76-211-106",
@@ -181,11 +181,11 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797514524,
+      "ts": 1797514801,
       "ok": true,
-      "ms": 108,
+      "ms": 150,
       "err": null,
-      "via": "ping→tcp_any"
+      "via": "ping"
      },
      "uptime": {
       "24h": 99.306,
@@ -201,7 +201,7 @@
  "overall": "up",
  "global_uptime": {
   "24h": 64.429,
-  "7d": 90.34,
+  "7d": 90.349,
   "30d": 98.315,
   "90d": 99.077
  }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T19:33:39+00:00",
+ "generated_at": "2026-12-18T19:38:35+00:00",
  "sla_target": 99.9,
  "confirm_failures": 2,
  "groups": [
@@ -10,20 +10,19 @@
      "id": "web-site",
      "name": "zelhay-host.fr",
      "type": "http",
-     "status": "up",
+     "status": "degraded",
      "last": {
-      "ts": 1797622420,
-      "ok": true,
-      "ms": 550,
-      "err": null,
-      "via": "http",
-      "tls_days_left": 61
+      "ts": 1797622753,
+      "ok": false,
+      "ms": null,
+      "err": "URLError: <urlopen error timed out>",
+      "via": "http"
      },
      "uptime": {
-      "24h": 100.0,
-      "7d": 84.163,
-      "30d": 96.543,
-      "90d": 98.425
+      "24h": 99.654,
+      "7d": 84.105,
+      "30d": 96.529,
+      "90d": 98.419
      },
      "avg_ms_24h": 674
     },
@@ -31,20 +30,19 @@
      "id": "web-web",
      "name": "web.zelhay-host.fr",
      "type": "http",
-     "status": "up",
+     "status": "degraded",
      "last": {
-      "ts": 1797622420,
-      "ok": true,
-      "ms": 559,
-      "err": null,
-      "via": "http",
-      "tls_days_left": 61
+      "ts": 1797622752,
+      "ok": false,
+      "ms": null,
+      "err": "URLError: <urlopen error timed out>",
+      "via": "http"
      },
      "uptime": {
-      "24h": 100.0,
-      "7d": 84.163,
-      "30d": 96.439,
-      "90d": 98.389
+      "24h": 99.654,
+      "7d": 84.105,
+      "30d": 96.424,
+      "90d": 98.383
      },
      "avg_ms_24h": 672
     },
@@ -52,43 +50,41 @@
      "id": "web-game",
      "name": "game.zelhay-host.fr",
      "type": "http",
-     "status": "up",
+     "status": "degraded",
      "last": {
-      "ts": 1797622421,
-      "ok": true,
-      "ms": 963,
-      "err": null,
-      "via": "http",
-      "tls_days_left": 61
+      "ts": 1797622753,
+      "ok": false,
+      "ms": null,
+      "err": "URLError: <urlopen error timed out>",
+      "via": "http"
      },
      "uptime": {
-      "24h": 100.0,
-      "7d": 84.163,
-      "30d": 96.543,
-      "90d": 98.354
+      "24h": 99.654,
+      "7d": 84.105,
+      "30d": 96.529,
+      "90d": 98.348
      },
-     "avg_ms_24h": 888
+     "avg_ms_24h": 887
     },
     {
      "id": "web-console",
      "name": "console.zelhay-host.fr",
      "type": "http",
-     "status": "up",
+     "status": "degraded",
      "last": {
-      "ts": 1797622420,
-      "ok": true,
-      "ms": 777,
-      "err": null,
-      "via": "http",
-      "tls_days_left": 61
+      "ts": 1797622753,
+      "ok": false,
+      "ms": null,
+      "err": "URLError: <urlopen error timed out>",
+      "via": "http"
      },
      "uptime": {
-      "24h": 100.0,
-      "7d": 84.163,
-      "30d": 96.543,
-      "90d": 98.425
+      "24h": 99.654,
+      "7d": 84.105,
+      "30d": 96.529,
+      "90d": 98.419
      },
-     "avg_ms_24h": 886
+     "avg_ms_24h": 884
     }
    ]
   },
@@ -101,9 +97,9 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797622472,
+      "ts": 1797622768,
       "ok": true,
-      "ms": 100,
+      "ms": 128,
       "err": null,
       "via": "ping→tcp_any"
      },
@@ -119,21 +115,21 @@
      "id": "ip-87-76-211-101",
      "name": "87.76.211.101",
      "type": "ping",
-     "status": "up",
+     "status": "degraded",
      "last": {
-      "ts": 1797622472,
-      "ok": true,
-      "ms": 110,
-      "err": null,
-      "via": "ping→tcp_any"
+      "ts": 1797622816,
+      "ok": false,
+      "ms": 8003,
+      "err": "ICMP sans réponse",
+      "via": "ping"
      },
      "uptime": {
-      "24h": 100.0,
-      "7d": 99.239,
-      "30d": 99.806,
-      "90d": 99.756
+      "24h": 99.654,
+      "7d": 99.171,
+      "30d": 99.791,
+      "90d": 99.75
      },
-     "avg_ms_24h": 132
+     "avg_ms_24h": 159
     },
     {
      "id": "ip-87-76-211-103",
@@ -141,9 +137,9 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797622472,
+      "ts": 1797622768,
       "ok": true,
-      "ms": 103,
+      "ms": 144,
       "err": null,
       "via": "ping→tcp_any"
      },
@@ -161,9 +157,9 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797622456,
+      "ts": 1797622752,
       "ok": true,
-      "ms": 112,
+      "ms": 146,
       "err": null,
       "via": "ping→tcp_any"
      },
@@ -179,30 +175,30 @@
      "id": "ip-87-76-211-106",
      "name": "87.76.211.106",
      "type": "ping",
-     "status": "up",
+     "status": "degraded",
      "last": {
-      "ts": 1797622456,
-      "ok": true,
-      "ms": 103,
-      "err": null,
-      "via": "ping→tcp_any"
+      "ts": 1797622816,
+      "ok": false,
+      "ms": 8001,
+      "err": "ICMP sans réponse",
+      "via": "ping"
      },
      "uptime": {
-      "24h": 100.0,
-      "7d": 99.654,
-      "30d": 99.91,
-      "90d": 99.792
+      "24h": 99.654,
+      "7d": 99.585,
+      "30d": 99.895,
+      "90d": 99.786
      },
-     "avg_ms_24h": 132
+     "avg_ms_24h": 159
     }
    ]
   }
  ],
- "overall": "up",
+ "overall": "degraded",
  "global_uptime": {
-  "24h": 100.0,
-  "7d": 92.731,
-  "30d": 98.389,
-  "90d": 99.096
+  "24h": 99.769,
+  "7d": 92.69,
+  "30d": 98.379,
+  "90d": 99.092
  }
 }

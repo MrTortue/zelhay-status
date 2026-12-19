@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T11:49:38+00:00",
+ "generated_at": "2026-12-19T11:54:25+00:00",
  "sla_target": 99.9,
  "confirm_failures": 2,
  "groups": [
@@ -12,20 +12,20 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1797680979,
+      "ts": 1797681267,
       "ok": true,
-      "ms": 818,
+      "ms": 773,
       "err": null,
       "via": "http",
       "tls_days_left": 60
      },
      "uptime": {
       "24h": 98.258,
-      "7d": 85.723,
+      "7d": 85.732,
       "30d": 96.515,
       "90d": 98.414
      },
-     "avg_ms_24h": 704
+     "avg_ms_24h": 705
     },
     {
      "id": "web-web",
@@ -33,16 +33,16 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1797680979,
+      "ts": 1797681266,
       "ok": true,
-      "ms": 844,
+      "ms": 569,
       "err": null,
       "via": "http",
       "tls_days_left": 60
      },
      "uptime": {
       "24h": 98.258,
-      "7d": 85.723,
+      "7d": 85.732,
       "30d": 96.412,
       "90d": 98.378
      },
@@ -54,20 +54,20 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1797680979,
+      "ts": 1797681267,
       "ok": true,
-      "ms": 825,
+      "ms": 754,
       "err": null,
       "via": "http",
       "tls_days_left": 60
      },
      "uptime": {
       "24h": 98.258,
-      "7d": 85.723,
+      "7d": 85.732,
       "30d": 96.515,
       "90d": 98.343
      },
-     "avg_ms_24h": 900
+     "avg_ms_24h": 901
     },
     {
      "id": "web-console",
@@ -75,20 +75,20 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1797680980,
+      "ts": 1797681267,
       "ok": true,
-      "ms": 972,
+      "ms": 1091,
       "err": null,
       "via": "http",
       "tls_days_left": 60
      },
      "uptime": {
       "24h": 98.258,
-      "7d": 85.723,
+      "7d": 85.732,
       "30d": 96.515,
       "90d": 98.414
      },
-     "avg_ms_24h": 908
+     "avg_ms_24h": 909
     }
    ]
   },
@@ -101,11 +101,11 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797680978,
+      "ts": 1797681319,
       "ok": true,
-      "ms": 136,
+      "ms": 114,
       "err": null,
-      "via": "ping"
+      "via": "ping→tcp_any"
      },
      "uptime": {
       "24h": 100.0,
@@ -121,14 +121,14 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797680978,
+      "ts": 1797681319,
       "ok": true,
-      "ms": 157,
+      "ms": 152,
       "err": null,
-      "via": "ping"
+      "via": "ping→tcp_any"
      },
      "uptime": {
-      "24h": 98.258,
+      "24h": 98.264,
       "7d": 99.024,
       "30d": 99.734,
       "90d": 99.73
@@ -141,11 +141,11 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797680978,
+      "ts": 1797681319,
       "ok": true,
-      "ms": 155,
+      "ms": 141,
       "err": null,
-      "via": "ping"
+      "via": "ping→tcp_any"
      },
      "uptime": {
       "24h": 100.0,
@@ -161,11 +161,11 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797680978,
+      "ts": 1797681303,
       "ok": true,
-      "ms": 151,
+      "ms": 149,
       "err": null,
-      "via": "ping"
+      "via": "ping→tcp_any"
      },
      "uptime": {
       "24h": 100.0,
@@ -181,11 +181,11 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1797680978,
+      "ts": 1797681303,
       "ok": true,
-      "ms": 154,
+      "ms": 132,
       "err": null,
-      "via": "ping"
+      "via": "ping→tcp_any"
      },
      "uptime": {
       "24h": 98.258,
@@ -201,7 +201,7 @@
  "overall": "up",
  "global_uptime": {
   "24h": 98.839,
-  "7d": 93.384,
+  "7d": 93.388,
   "30d": 98.361,
   "90d": 99.087
  }

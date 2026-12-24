@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T23:22:40+00:00",
+ "generated_at": "2026-12-24T23:27:43+00:00",
  "sla_target": 99.9,
  "confirm_failures": 2,
  "groups": [
@@ -12,49 +12,7 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798154561,
-      "ok": true,
-      "ms": 566,
-      "err": null,
-      "via": "http",
-      "tls_days_left": 55
-     },
-     "uptime": {
-      "24h": 100.0,
-      "7d": 99.748,
-      "30d": 96.53,
-      "90d": 98.546
-     },
-     "avg_ms_24h": 716
-    },
-    {
-     "id": "web-web",
-     "name": "web.zelhay-host.fr",
-     "type": "http",
-     "status": "up",
-     "last": {
-      "ts": 1798154561,
-      "ok": true,
-      "ms": 648,
-      "err": null,
-      "via": "http",
-      "tls_days_left": 55
-     },
-     "uptime": {
-      "24h": 100.0,
-      "7d": 99.748,
-      "30d": 96.545,
-      "90d": 98.513
-     },
-     "avg_ms_24h": 689
-    },
-    {
-     "id": "web-game",
-     "name": "game.zelhay-host.fr",
-     "type": "http",
-     "status": "up",
-     "last": {
-      "ts": 1798154561,
+      "ts": 1798154864,
       "ok": true,
       "ms": 874,
       "err": null,
@@ -65,9 +23,51 @@
       "24h": 100.0,
       "7d": 99.748,
       "30d": 96.53,
+      "90d": 98.546
+     },
+     "avg_ms_24h": 717
+    },
+    {
+     "id": "web-web",
+     "name": "web.zelhay-host.fr",
+     "type": "http",
+     "status": "up",
+     "last": {
+      "ts": 1798154864,
+      "ok": true,
+      "ms": 730,
+      "err": null,
+      "via": "http",
+      "tls_days_left": 55
+     },
+     "uptime": {
+      "24h": 100.0,
+      "7d": 99.748,
+      "30d": 96.545,
+      "90d": 98.514
+     },
+     "avg_ms_24h": 690
+    },
+    {
+     "id": "web-game",
+     "name": "game.zelhay-host.fr",
+     "type": "http",
+     "status": "up",
+     "last": {
+      "ts": 1798154864,
+      "ok": true,
+      "ms": 1016,
+      "err": null,
+      "via": "http",
+      "tls_days_left": 55
+     },
+     "uptime": {
+      "24h": 100.0,
+      "7d": 99.748,
+      "30d": 96.53,
       "90d": 98.481
      },
-     "avg_ms_24h": 925
+     "avg_ms_24h": 926
     },
     {
      "id": "web-console",
@@ -75,9 +75,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798154561,
+      "ts": 1798154864,
       "ok": true,
-      "ms": 566,
+      "ms": 1028,
       "err": null,
       "via": "http",
       "tls_days_left": 55
@@ -88,7 +88,7 @@
       "30d": 96.53,
       "90d": 98.546
      },
-     "avg_ms_24h": 926
+     "avg_ms_24h": 927
     }
    ]
   },
@@ -101,9 +101,9 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1798154613,
+      "ts": 1798154916,
       "ok": true,
-      "ms": 94,
+      "ms": 141,
       "err": null,
       "via": "ping→tcp_any"
      },
@@ -121,9 +121,9 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1798154613,
+      "ts": 1798154916,
       "ok": true,
-      "ms": 107,
+      "ms": 175,
       "err": null,
       "via": "ping→tcp_any"
      },
@@ -141,9 +141,9 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1798154613,
+      "ts": 1798154916,
       "ok": true,
-      "ms": 103,
+      "ms": 172,
       "err": null,
       "via": "ping→tcp_any"
      },
@@ -161,9 +161,9 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1798154597,
+      "ts": 1798154900,
       "ok": true,
-      "ms": 109,
+      "ms": 162,
       "err": null,
       "via": "ping→tcp_any"
      },
@@ -181,9 +181,9 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1798154597,
+      "ts": 1798154900,
       "ok": true,
-      "ms": 108,
+      "ms": 160,
       "err": null,
       "via": "ping→tcp_any"
      },

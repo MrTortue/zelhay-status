@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T01:07:38+00:00",
+ "generated_at": "2026-12-26T01:12:35+00:00",
  "sla_target": 99.9,
  "confirm_failures": 2,
  "groups": [
@@ -12,9 +12,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798247259,
+      "ts": 1798247555,
       "ok": true,
-      "ms": 662,
+      "ms": 476,
       "err": null,
       "via": "http",
       "tls_days_left": 53
@@ -33,9 +33,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798247259,
+      "ts": 1798247556,
       "ok": true,
-      "ms": 532,
+      "ms": 560,
       "err": null,
       "via": "http",
       "tls_days_left": 53
@@ -54,9 +54,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798247259,
+      "ts": 1798247556,
       "ok": true,
-      "ms": 661,
+      "ms": 723,
       "err": null,
       "via": "http",
       "tls_days_left": 53
@@ -67,7 +67,7 @@
       "30d": 96.585,
       "90d": 98.506
      },
-     "avg_ms_24h": 873
+     "avg_ms_24h": 874
     },
     {
      "id": "web-console",
@@ -75,9 +75,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798247260,
+      "ts": 1798247556,
       "ok": true,
-      "ms": 1413,
+      "ms": 722,
       "err": null,
       "via": "http",
       "tls_days_left": 53
@@ -101,19 +101,19 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798247359,
+      "ts": 1798247656,
       "ok": false,
-      "ms": 8002,
+      "ms": 8001,
       "err": "ICMP sans réponse",
       "via": "ping"
      },
      "uptime": {
-      "24h": 91.349,
-      "7d": 98.741,
+      "24h": 91.003,
+      "7d": 98.691,
       "30d": 99.564,
-      "90d": 99.709
+      "90d": 99.703
      },
-     "avg_ms_24h": 800
+     "avg_ms_24h": 827
     },
     {
      "id": "ip-87-76-211-101",
@@ -121,19 +121,19 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798247359,
+      "ts": 1798247656,
       "ok": false,
-      "ms": 8001,
+      "ms": 8002,
       "err": "ICMP sans réponse",
       "via": "ping"
      },
      "uptime": {
-      "24h": 86.159,
-      "7d": 97.986,
+      "24h": 85.813,
+      "7d": 97.937,
       "30d": 99.157,
-      "90d": 99.544
+      "90d": 99.539
      },
-     "avg_ms_24h": 1224
+     "avg_ms_24h": 1251
     },
     {
      "id": "ip-87-76-211-103",
@@ -141,19 +141,19 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798247359,
+      "ts": 1798247656,
       "ok": false,
       "ms": 8001,
       "err": "ICMP sans réponse",
       "via": "ping"
      },
      "uptime": {
-      "24h": 86.159,
-      "7d": 97.986,
+      "24h": 85.813,
+      "7d": 97.937,
       "30d": 99.273,
-      "90d": 98.983
+      "90d": 98.978
      },
-     "avg_ms_24h": 1223
+     "avg_ms_24h": 1251
     },
     {
      "id": "ip-87-76-211-105",
@@ -161,19 +161,19 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798247359,
+      "ts": 1798247656,
       "ok": false,
-      "ms": 8002,
+      "ms": 8001,
       "err": "ICMP sans réponse",
       "via": "ping"
      },
      "uptime": {
-      "24h": 86.159,
-      "7d": 97.986,
+      "24h": 85.813,
+      "7d": 97.936,
       "30d": 99.361,
-      "90d": 99.613
+      "90d": 99.608
      },
-     "avg_ms_24h": 1249
+     "avg_ms_24h": 1276
     },
     {
      "id": "ip-87-76-211-106",
@@ -181,28 +181,28 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798247359,
+      "ts": 1798247656,
       "ok": false,
       "ms": 8001,
       "err": "ICMP sans réponse",
       "via": "ping"
      },
      "uptime": {
-      "24h": 86.159,
-      "7d": 97.936,
+      "24h": 85.813,
+      "7d": 97.885,
       "30d": 99.244,
-      "90d": 99.571
+      "90d": 99.566
      },
-     "avg_ms_24h": 1249
+     "avg_ms_24h": 1276
     }
    ]
   }
  ],
  "overall": "down",
  "global_uptime": {
-  "24h": 92.887,
-  "7d": 98.959,
+  "24h": 92.695,
+  "7d": 98.932,
   "30d": 98.106,
-  "90d": 99.067
+  "90d": 99.064
  }
 }

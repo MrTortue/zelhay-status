@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T23:13:47+00:00",
+ "generated_at": "2026-12-28T23:18:48+00:00",
  "sla_target": 99.9,
  "confirm_failures": 2,
  "groups": [
@@ -12,9 +12,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798499628,
+      "ts": 1798499930,
       "ok": true,
-      "ms": 542,
+      "ms": 756,
       "err": null,
       "via": "http",
       "tls_days_left": 51
@@ -33,9 +33,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798499628,
+      "ts": 1798499930,
       "ok": true,
-      "ms": 494,
+      "ms": 696,
       "err": null,
       "via": "http",
       "tls_days_left": 51
@@ -54,9 +54,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798499628,
+      "ts": 1798499930,
       "ok": true,
-      "ms": 911,
+      "ms": 754,
       "err": null,
       "via": "http",
       "tls_days_left": 51
@@ -67,7 +67,7 @@
       "30d": 96.439,
       "90d": 98.514
      },
-     "avg_ms_24h": 885
+     "avg_ms_24h": 884
     },
     {
      "id": "web-console",
@@ -75,9 +75,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798499628,
+      "ts": 1798499930,
       "ok": true,
-      "ms": 901,
+      "ms": 754,
       "err": null,
       "via": "http",
       "tls_days_left": 51
@@ -88,7 +88,7 @@
       "30d": 96.439,
       "90d": 98.575
      },
-     "avg_ms_24h": 867
+     "avg_ms_24h": 865
     }
    ]
   },
@@ -101,17 +101,17 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798499728,
+      "ts": 1798500030,
       "ok": false,
-      "ms": 8003,
+      "ms": 8001,
       "err": "ICMP sans réponse",
       "via": "ping"
      },
      "uptime": {
       "24h": 0.0,
-      "7d": 57.143,
-      "30d": 87.384,
-      "90d": 95.465
+      "7d": 57.093,
+      "30d": 87.369,
+      "90d": 95.461
      },
      "avg_ms_24h": 8002
     },
@@ -121,19 +121,19 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798499728,
+      "ts": 1798500030,
       "ok": false,
-      "ms": 8002,
+      "ms": 8001,
       "err": "ICMP sans réponse",
       "via": "ping"
      },
      "uptime": {
-      "24h": 7.317,
-      "7d": 71.925,
-      "30d": 91.526,
-      "90d": 96.896
+      "24h": 6.969,
+      "7d": 71.875,
+      "30d": 91.512,
+      "90d": 96.891
      },
-     "avg_ms_24h": 7426
+     "avg_ms_24h": 7453
     },
     {
      "id": "ip-87-76-211-103",
@@ -141,17 +141,17 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798499728,
+      "ts": 1798500030,
       "ok": false,
-      "ms": 8003,
+      "ms": 8002,
       "err": "ICMP sans réponse",
       "via": "ping"
      },
      "uptime": {
       "24h": 0.0,
-      "7d": 56.399,
-      "30d": 87.093,
-      "90d": 94.77
+      "7d": 56.349,
+      "30d": 87.078,
+      "90d": 94.766
      },
      "avg_ms_24h": 8002
     },
@@ -161,17 +161,17 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798499728,
+      "ts": 1798500030,
       "ok": false,
-      "ms": 8002,
+      "ms": 8001,
       "err": "ICMP sans réponse",
       "via": "ping"
      },
      "uptime": {
       "24h": 0.0,
-      "7d": 56.399,
-      "30d": 87.18,
-      "90d": 95.374
+      "7d": 56.349,
+      "30d": 87.166,
+      "90d": 95.369
      },
      "avg_ms_24h": 8002
     },
@@ -181,28 +181,28 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798499728,
+      "ts": 1798500030,
       "ok": false,
-      "ms": 8003,
+      "ms": 8001,
       "err": "ICMP sans réponse",
       "via": "ping"
      },
      "uptime": {
       "24h": 0.0,
-      "7d": 56.399,
-      "30d": 87.064,
-      "90d": 95.334
+      "7d": 56.349,
+      "30d": 87.049,
+      "90d": 95.329
      },
-     "avg_ms_24h": 8002
+     "avg_ms_24h": 8001
     }
    ]
   }
  ],
  "overall": "down",
  "global_uptime": {
-  "24h": 43.554,
-  "7d": 77.342,
-  "30d": 91.778,
-  "90d": 96.894
+  "24h": 43.515,
+  "7d": 77.315,
+  "30d": 91.77,
+  "90d": 96.892
  }
 }

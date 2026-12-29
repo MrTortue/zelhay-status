@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T05:45:53+00:00",
+ "generated_at": "2026-12-29T05:50:40+00:00",
  "sla_target": 99.9,
  "confirm_failures": 2,
  "groups": [
@@ -12,9 +12,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798523153,
+      "ts": 1798523441,
       "ok": true,
-      "ms": 456,
+      "ms": 597,
       "err": null,
       "via": "http",
       "tls_days_left": 50
@@ -25,7 +25,7 @@
       "30d": 96.431,
       "90d": 98.579
      },
-     "avg_ms_24h": 665
+     "avg_ms_24h": 666
     },
     {
      "id": "web-web",
@@ -33,9 +33,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798523153,
+      "ts": 1798523441,
       "ok": true,
-      "ms": 499,
+      "ms": 454,
       "err": null,
       "via": "http",
       "tls_days_left": 50
@@ -54,9 +54,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798523153,
+      "ts": 1798523441,
       "ok": true,
-      "ms": 604,
+      "ms": 929,
       "err": null,
       "via": "http",
       "tls_days_left": 50
@@ -67,7 +67,7 @@
       "30d": 96.431,
       "90d": 98.519
      },
-     "avg_ms_24h": 887
+     "avg_ms_24h": 888
     },
     {
      "id": "web-console",
@@ -75,9 +75,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798523153,
+      "ts": 1798523441,
       "ok": true,
-      "ms": 529,
+      "ms": 927,
       "err": null,
       "via": "http",
       "tls_days_left": 50
@@ -88,7 +88,7 @@
       "30d": 96.431,
       "90d": 98.579
      },
-     "avg_ms_24h": 875
+     "avg_ms_24h": 876
     }
    ]
   },
@@ -101,17 +101,17 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798523254,
+      "ts": 1798523541,
       "ok": false,
-      "ms": 8002,
+      "ms": 8004,
       "err": "ICMP sans réponse",
       "via": "ping"
      },
      "uptime": {
       "24h": 0.0,
-      "7d": 53.673,
-      "30d": 86.436,
-      "90d": 95.161
+      "7d": 53.623,
+      "30d": 86.424,
+      "90d": 95.156
      },
      "avg_ms_24h": 8002
     },
@@ -121,17 +121,17 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798523254,
+      "ts": 1798523541,
       "ok": false,
-      "ms": 8002,
+      "ms": 8003,
       "err": "ICMP sans réponse",
       "via": "ping"
      },
      "uptime": {
       "24h": 0.369,
-      "7d": 68.566,
-      "30d": 90.589,
-      "90d": 96.587
+      "7d": 68.516,
+      "30d": 90.575,
+      "90d": 96.582
      },
      "avg_ms_24h": 7973
     },
@@ -141,17 +141,17 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798523254,
+      "ts": 1798523541,
       "ok": false,
-      "ms": 8003,
+      "ms": 8004,
       "err": "ICMP sans réponse",
       "via": "ping"
      },
      "uptime": {
       "24h": 0.0,
-      "7d": 52.924,
-      "30d": 86.145,
-      "90d": 94.469
+      "7d": 52.874,
+      "30d": 86.133,
+      "90d": 94.464
      },
      "avg_ms_24h": 8002
     },
@@ -161,17 +161,17 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798523254,
+      "ts": 1798523541,
       "ok": false,
-      "ms": 8001,
+      "ms": 8003,
       "err": "ICMP sans réponse",
       "via": "ping"
      },
      "uptime": {
       "24h": 0.0,
-      "7d": 52.924,
-      "30d": 86.233,
-      "90d": 95.07
+      "7d": 52.874,
+      "30d": 86.218,
+      "90d": 95.065
      },
      "avg_ms_24h": 8002
     },
@@ -181,17 +181,17 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798523254,
+      "ts": 1798523541,
       "ok": false,
-      "ms": 8002,
+      "ms": 8003,
       "err": "ICMP sans réponse",
       "via": "ping"
      },
      "uptime": {
       "24h": 0.0,
-      "7d": 52.924,
-      "30d": 86.116,
-      "90d": 95.03
+      "7d": 52.874,
+      "30d": 86.101,
+      "90d": 95.025
      },
      "avg_ms_24h": 8002
     }
@@ -201,8 +201,8 @@
  "overall": "down",
  "global_uptime": {
   "24h": 42.681,
-  "7d": 75.423,
-  "30d": 91.249,
-  "90d": 96.727
+  "7d": 75.396,
+  "30d": 91.242,
+  "90d": 96.724
  }
 }

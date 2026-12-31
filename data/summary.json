@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:24:02+00:00",
+ "generated_at": "2026-12-31T10:29:03+00:00",
  "sla_target": 99.9,
  "confirm_failures": 2,
  "groups": [
@@ -12,70 +12,7 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798712643,
-      "ok": true,
-      "ms": 510,
-      "err": null,
-      "via": "http",
-      "tls_days_left": 48
-     },
-     "uptime": {
-      "24h": 100.0,
-      "7d": 99.448,
-      "30d": 96.429,
-      "90d": 98.623
-     },
-     "avg_ms_24h": 652
-    },
-    {
-     "id": "web-web",
-     "name": "web.zelhay-host.fr",
-     "type": "http",
-     "status": "up",
-     "last": {
-      "ts": 1798712643,
-      "ok": true,
-      "ms": 503,
-      "err": null,
-      "via": "http",
-      "tls_days_left": 48
-     },
-     "uptime": {
-      "24h": 100.0,
-      "7d": 99.448,
-      "30d": 96.429,
-      "90d": 98.593
-     },
-     "avg_ms_24h": 655
-    },
-    {
-     "id": "web-game",
-     "name": "game.zelhay-host.fr",
-     "type": "http",
-     "status": "up",
-     "last": {
-      "ts": 1798712643,
-      "ok": true,
-      "ms": 713,
-      "err": null,
-      "via": "http",
-      "tls_days_left": 48
-     },
-     "uptime": {
-      "24h": 100.0,
-      "7d": 99.448,
-      "30d": 96.429,
-      "90d": 98.564
-     },
-     "avg_ms_24h": 871
-    },
-    {
-     "id": "web-console",
-     "name": "console.zelhay-host.fr",
-     "type": "http",
-     "status": "up",
-     "last": {
-      "ts": 1798712643,
+      "ts": 1798712944,
       "ok": true,
       "ms": 507,
       "err": null,
@@ -88,7 +25,70 @@
       "30d": 96.429,
       "90d": 98.623
      },
-     "avg_ms_24h": 881
+     "avg_ms_24h": 651
+    },
+    {
+     "id": "web-web",
+     "name": "web.zelhay-host.fr",
+     "type": "http",
+     "status": "up",
+     "last": {
+      "ts": 1798712944,
+      "ok": true,
+      "ms": 509,
+      "err": null,
+      "via": "http",
+      "tls_days_left": 48
+     },
+     "uptime": {
+      "24h": 100.0,
+      "7d": 99.448,
+      "30d": 96.429,
+      "90d": 98.594
+     },
+     "avg_ms_24h": 654
+    },
+    {
+     "id": "web-game",
+     "name": "game.zelhay-host.fr",
+     "type": "http",
+     "status": "up",
+     "last": {
+      "ts": 1798712944,
+      "ok": true,
+      "ms": 617,
+      "err": null,
+      "via": "http",
+      "tls_days_left": 48
+     },
+     "uptime": {
+      "24h": 100.0,
+      "7d": 99.448,
+      "30d": 96.429,
+      "90d": 98.564
+     },
+     "avg_ms_24h": 869
+    },
+    {
+     "id": "web-console",
+     "name": "console.zelhay-host.fr",
+     "type": "http",
+     "status": "up",
+     "last": {
+      "ts": 1798712944,
+      "ok": true,
+      "ms": 623,
+      "err": null,
+      "via": "http",
+      "tls_days_left": 48
+     },
+     "uptime": {
+      "24h": 100.0,
+      "7d": 99.448,
+      "30d": 96.429,
+      "90d": 98.623
+     },
+     "avg_ms_24h": 879
     }
    ]
   },
@@ -101,7 +101,7 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798712743,
+      "ts": 1798713044,
       "ok": false,
       "ms": 8003,
       "err": "ICMP sans réponse",
@@ -109,9 +109,9 @@
      },
      "uptime": {
       "24h": 0.0,
-      "7d": 22.066,
-      "30d": 77.292,
-      "90d": 92.237
+      "7d": 22.016,
+      "30d": 77.277,
+      "90d": 92.233
      },
      "avg_ms_24h": 8002
     },
@@ -121,17 +121,17 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798712743,
+      "ts": 1798713044,
       "ok": false,
-      "ms": 8002,
+      "ms": 8003,
       "err": "ICMP sans réponse",
       "via": "ping"
      },
      "uptime": {
       "24h": 0.0,
-      "7d": 37.011,
-      "30d": 81.446,
-      "90d": 93.619
+      "7d": 36.961,
+      "30d": 81.431,
+      "90d": 93.615
      },
      "avg_ms_24h": 8002
     },
@@ -141,7 +141,7 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798712743,
+      "ts": 1798713044,
       "ok": false,
       "ms": 8002,
       "err": "ICMP sans réponse",
@@ -149,9 +149,9 @@
      },
      "uptime": {
       "24h": 0.0,
-      "7d": 21.314,
-      "30d": 77.0,
-      "90d": 91.566
+      "7d": 21.264,
+      "30d": 76.986,
+      "90d": 91.561
      },
      "avg_ms_24h": 8002
     },
@@ -161,17 +161,17 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798712743,
+      "ts": 1798713044,
       "ok": false,
-      "ms": 8001,
+      "ms": 8003,
       "err": "ICMP sans réponse",
       "via": "ping"
      },
      "uptime": {
       "24h": 0.0,
-      "7d": 21.314,
-      "30d": 77.088,
-      "90d": 92.149
+      "7d": 21.264,
+      "30d": 77.073,
+      "90d": 92.144
      },
      "avg_ms_24h": 8002
     },
@@ -181,7 +181,7 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798712743,
+      "ts": 1798713044,
       "ok": false,
       "ms": 8002,
       "err": "ICMP sans réponse",
@@ -189,9 +189,9 @@
      },
      "uptime": {
       "24h": 0.0,
-      "7d": 21.314,
-      "30d": 76.971,
-      "90d": 92.11
+      "7d": 21.264,
+      "30d": 76.957,
+      "90d": 92.105
      },
      "avg_ms_24h": 8002
     }
@@ -201,8 +201,8 @@
  "overall": "down",
  "global_uptime": {
   "24h": 44.444,
-  "7d": 57.868,
-  "30d": 86.168,
-  "90d": 95.12
+  "7d": 57.84,
+  "30d": 86.16,
+  "90d": 95.118
  }
 }

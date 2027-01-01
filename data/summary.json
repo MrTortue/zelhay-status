@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T06:20:05+00:00",
+ "generated_at": "2027-01-01T06:24:50+00:00",
  "sla_target": 99.9,
  "confirm_failures": 2,
  "groups": [
@@ -12,9 +12,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798784407,
+      "ts": 1798784691,
       "ok": true,
-      "ms": 827,
+      "ms": 531,
       "err": null,
       "via": "http",
       "tls_days_left": 47
@@ -25,7 +25,7 @@
       "30d": 96.43,
       "90d": 98.639
      },
-     "avg_ms_24h": 652
+     "avg_ms_24h": 651
     },
     {
      "id": "web-web",
@@ -33,9 +33,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798784407,
+      "ts": 1798784691,
       "ok": true,
-      "ms": 816,
+      "ms": 510,
       "err": null,
       "via": "http",
       "tls_days_left": 47
@@ -46,7 +46,7 @@
       "30d": 96.43,
       "90d": 98.61
      },
-     "avg_ms_24h": 643
+     "avg_ms_24h": 642
     },
     {
      "id": "web-game",
@@ -54,9 +54,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798784407,
+      "ts": 1798784691,
       "ok": true,
-      "ms": 952,
+      "ms": 787,
       "err": null,
       "via": "http",
       "tls_days_left": 47
@@ -75,9 +75,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798784407,
+      "ts": 1798784691,
       "ok": true,
-      "ms": 983,
+      "ms": 791,
       "err": null,
       "via": "http",
       "tls_days_left": 47
@@ -101,17 +101,17 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798784506,
+      "ts": 1798784791,
       "ok": false,
-      "ms": 8002,
+      "ms": 8001,
       "err": "ICMP sans réponse",
       "via": "ping"
      },
      "uptime": {
       "24h": 0.0,
-      "7d": 10.12,
-      "30d": 73.802,
-      "90d": 91.165
+      "7d": 10.07,
+      "30d": 73.787,
+      "90d": 91.161
      },
      "avg_ms_24h": 8002
     },
@@ -121,19 +121,19 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1798784406,
+      "ts": 1798784727,
       "ok": true,
-      "ms": 134,
+      "ms": 115,
       "err": null,
-      "via": "ping"
+      "via": "ping→tcp_any"
      },
      "uptime": {
-      "24h": 28.276,
+      "24h": 28.621,
       "7d": 29.158,
       "30d": 79.149,
       "90d": 92.928
      },
-     "avg_ms_24h": 5773
+     "avg_ms_24h": 5746
     },
     {
      "id": "ip-87-76-211-103",
@@ -141,7 +141,7 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798784506,
+      "ts": 1798784791,
       "ok": false,
       "ms": 8002,
       "err": "ICMP sans réponse",
@@ -149,9 +149,9 @@
      },
      "uptime": {
       "24h": 0.0,
-      "7d": 9.369,
-      "30d": 73.51,
-      "90d": 90.501
+      "7d": 9.319,
+      "30d": 73.496,
+      "90d": 90.497
      },
      "avg_ms_24h": 8002
     },
@@ -161,17 +161,17 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798784506,
+      "ts": 1798784791,
       "ok": false,
-      "ms": 8001,
+      "ms": 8002,
       "err": "ICMP sans réponse",
       "via": "ping"
      },
      "uptime": {
       "24h": 0.0,
-      "7d": 9.323,
-      "30d": 73.598,
-      "90d": 91.078
+      "7d": 9.319,
+      "30d": 73.583,
+      "90d": 91.073
      },
      "avg_ms_24h": 8002
     },
@@ -181,17 +181,17 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798784506,
+      "ts": 1798784791,
       "ok": false,
-      "ms": 8001,
+      "ms": 8002,
       "err": "ICMP sans réponse",
       "via": "ping"
      },
      "uptime": {
       "24h": 0.0,
-      "7d": 9.323,
-      "30d": 73.481,
-      "90d": 91.039
+      "7d": 9.319,
+      "30d": 73.466,
+      "90d": 91.035
      },
      "avg_ms_24h": 8002
     }
@@ -200,9 +200,9 @@
  ],
  "overall": "down",
  "global_uptime": {
-  "24h": 47.586,
-  "7d": 51.677,
-  "30d": 84.362,
-  "90d": 94.576
+  "24h": 47.625,
+  "7d": 51.665,
+  "30d": 84.356,
+  "90d": 94.574
  }
 }

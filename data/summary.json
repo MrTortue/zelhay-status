@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T04:00:19+00:00",
+ "generated_at": "2027-01-01T04:04:14+00:00",
  "sla_target": 99.9,
  "confirm_failures": 2,
  "groups": [
@@ -12,9 +12,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798776020,
+      "ts": 1798776255,
       "ok": true,
-      "ms": 458,
+      "ms": 685,
       "err": null,
       "via": "http",
       "tls_days_left": 47
@@ -33,9 +33,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798776020,
+      "ts": 1798776255,
       "ok": true,
-      "ms": 439,
+      "ms": 677,
       "err": null,
       "via": "http",
       "tls_days_left": 47
@@ -46,7 +46,7 @@
       "30d": 96.43,
       "90d": 98.608
      },
-     "avg_ms_24h": 638
+     "avg_ms_24h": 639
     },
     {
      "id": "web-game",
@@ -54,9 +54,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798776020,
+      "ts": 1798776255,
       "ok": true,
-      "ms": 536,
+      "ms": 967,
       "err": null,
       "via": "http",
       "tls_days_left": 47
@@ -67,7 +67,7 @@
       "30d": 96.43,
       "90d": 98.579
      },
-     "avg_ms_24h": 863
+     "avg_ms_24h": 864
     },
     {
      "id": "web-console",
@@ -75,9 +75,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798776020,
+      "ts": 1798776255,
       "ok": true,
-      "ms": 542,
+      "ms": 969,
       "err": null,
       "via": "http",
       "tls_days_left": 47
@@ -101,17 +101,17 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798776120,
+      "ts": 1798776355,
       "ok": false,
-      "ms": 8003,
+      "ms": 8002,
       "err": "ICMP sans réponse",
       "via": "ping"
      },
      "uptime": {
       "24h": 0.0,
-      "7d": 11.479,
-      "30d": 74.21,
-      "90d": 91.289
+      "7d": 11.473,
+      "30d": 74.195,
+      "90d": 91.284
      },
      "avg_ms_24h": 8002
     },
@@ -121,19 +121,19 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1798776019,
+      "ts": 1798776291,
       "ok": true,
-      "ms": 94,
+      "ms": 146,
       "err": null,
-      "via": "ping"
+      "via": "ping→tcp_any"
      },
      "uptime": {
-      "24h": 18.621,
-      "7d": 29.123,
+      "24h": 18.966,
+      "7d": 29.158,
       "30d": 79.149,
-      "90d": 92.918
+      "90d": 92.919
      },
-     "avg_ms_24h": 6534
+     "avg_ms_24h": 6507
     },
     {
      "id": "ip-87-76-211-103",
@@ -141,17 +141,17 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798776120,
+      "ts": 1798776355,
       "ok": false,
-      "ms": 8002,
+      "ms": 8003,
       "err": "ICMP sans réponse",
       "via": "ping"
      },
      "uptime": {
       "24h": 0.0,
-      "7d": 10.727,
-      "30d": 73.918,
-      "90d": 90.624
+      "7d": 10.721,
+      "30d": 73.904,
+      "90d": 90.62
      },
      "avg_ms_24h": 8002
     },
@@ -161,17 +161,17 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798776120,
+      "ts": 1798776355,
       "ok": false,
-      "ms": 8003,
+      "ms": 8001,
       "err": "ICMP sans réponse",
       "via": "ping"
      },
      "uptime": {
       "24h": 0.0,
-      "7d": 10.727,
-      "30d": 74.002,
-      "90d": 91.201
+      "7d": 10.721,
+      "30d": 73.991,
+      "90d": 91.197
      },
      "avg_ms_24h": 8002
     },
@@ -181,17 +181,17 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798776120,
+      "ts": 1798776355,
       "ok": false,
-      "ms": 8002,
+      "ms": 8001,
       "err": "ICMP sans réponse",
       "via": "ping"
      },
      "uptime": {
       "24h": 0.0,
-      "7d": 10.727,
-      "30d": 73.885,
-      "90d": 91.163
+      "7d": 10.721,
+      "30d": 73.874,
+      "90d": 91.158
      },
      "avg_ms_24h": 8002
     }
@@ -200,9 +200,9 @@
  ],
  "overall": "down",
  "global_uptime": {
-  "24h": 46.513,
-  "7d": 52.287,
-  "30d": 84.543,
-  "90d": 94.628
+  "24h": 46.552,
+  "7d": 52.288,
+  "30d": 84.537,
+  "90d": 94.627
  }
 }

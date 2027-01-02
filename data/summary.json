@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T08:48:05+00:00",
+ "generated_at": "2027-01-02T08:53:29+00:00",
  "sla_target": 99.9,
  "confirm_failures": 2,
  "groups": [
@@ -12,9 +12,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798879686,
+      "ts": 1798880010,
       "ok": true,
-      "ms": 499,
+      "ms": 773,
       "err": null,
       "via": "http",
       "tls_days_left": 46
@@ -25,7 +25,7 @@
       "30d": 96.431,
       "90d": 98.66
      },
-     "avg_ms_24h": 641
+     "avg_ms_24h": 639
     },
     {
      "id": "web-web",
@@ -33,9 +33,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798879686,
+      "ts": 1798880010,
       "ok": true,
-      "ms": 589,
+      "ms": 764,
       "err": null,
       "via": "http",
       "tls_days_left": 46
@@ -46,7 +46,7 @@
       "30d": 96.431,
       "90d": 98.631
      },
-     "avg_ms_24h": 639
+     "avg_ms_24h": 638
     },
     {
      "id": "web-game",
@@ -54,9 +54,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798879686,
+      "ts": 1798880010,
       "ok": true,
-      "ms": 800,
+      "ms": 954,
       "err": null,
       "via": "http",
       "tls_days_left": 46
@@ -67,7 +67,7 @@
       "30d": 96.431,
       "90d": 98.602
      },
-     "avg_ms_24h": 867
+     "avg_ms_24h": 866
     },
     {
      "id": "web-console",
@@ -75,9 +75,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798879686,
+      "ts": 1798880010,
       "ok": true,
-      "ms": 799,
+      "ms": 931,
       "err": null,
       "via": "http",
       "tls_days_left": 46
@@ -88,7 +88,7 @@
       "30d": 96.431,
       "90d": 98.66
      },
-     "avg_ms_24h": 872
+     "avg_ms_24h": 870
     }
    ]
   },
@@ -101,17 +101,17 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798879786,
+      "ts": 1798880110,
       "ok": false,
-      "ms": 8003,
+      "ms": 8002,
       "err": "ICMP sans réponse",
       "via": "ping"
      },
      "uptime": {
       "24h": 0.0,
       "7d": 0.0,
-      "30d": 69.177,
-      "90d": 89.782
+      "30d": 69.162,
+      "90d": 89.778
      },
      "avg_ms_24h": 8002
     },
@@ -121,17 +121,17 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1798879722,
+      "ts": 1798880009,
       "ok": true,
-      "ms": 92,
+      "ms": 139,
       "err": null,
-      "via": "ping→tcp_any"
+      "via": "ping"
      },
      "uptime": {
       "24h": 100.0,
-      "7d": 35.739,
+      "7d": 35.789,
       "30d": 79.155,
-      "90d": 93.035
+      "90d": 93.036
      },
      "avg_ms_24h": 118
     },
@@ -141,7 +141,7 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798879786,
+      "ts": 1798880110,
       "ok": false,
       "ms": 8003,
       "err": "ICMP sans réponse",
@@ -150,8 +150,8 @@
      "uptime": {
       "24h": 0.0,
       "7d": 0.0,
-      "30d": 68.886,
-      "90d": 89.128
+      "30d": 68.871,
+      "90d": 89.124
      },
      "avg_ms_24h": 8002
     },
@@ -161,7 +161,7 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798879786,
+      "ts": 1798880110,
       "ok": false,
       "ms": 8003,
       "err": "ICMP sans réponse",
@@ -170,8 +170,8 @@
      "uptime": {
       "24h": 0.0,
       "7d": 0.0,
-      "30d": 68.973,
-      "90d": 89.696
+      "30d": 68.958,
+      "90d": 89.692
      },
      "avg_ms_24h": 8002
     },
@@ -181,7 +181,7 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798879786,
+      "ts": 1798880110,
       "ok": false,
       "ms": 8002,
       "err": "ICMP sans réponse",
@@ -190,8 +190,8 @@
      "uptime": {
       "24h": 0.0,
       "7d": 0.0,
-      "30d": 68.857,
-      "90d": 89.658
+      "30d": 68.842,
+      "90d": 89.654
      },
      "avg_ms_24h": 8002
     }
@@ -201,8 +201,8 @@
  "overall": "down",
  "global_uptime": {
   "24h": 55.556,
-  "7d": 48.171,
-  "30d": 82.308,
-  "90d": 93.984
+  "7d": 48.176,
+  "30d": 82.301,
+  "90d": 93.982
  }
 }

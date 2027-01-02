@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T11:45:52+00:00",
+ "generated_at": "2027-01-02T11:50:51+00:00",
  "sla_target": 99.9,
  "confirm_failures": 2,
  "groups": [
@@ -12,9 +12,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798890353,
+      "ts": 1798890651,
       "ok": true,
-      "ms": 1008,
+      "ms": 531,
       "err": null,
       "via": "http",
       "tls_days_left": 46
@@ -25,7 +25,7 @@
       "30d": 96.432,
       "90d": 98.662
      },
-     "avg_ms_24h": 633
+     "avg_ms_24h": 630
     },
     {
      "id": "web-web",
@@ -33,9 +33,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798890353,
+      "ts": 1798890652,
       "ok": true,
-      "ms": 510,
+      "ms": 407,
       "err": null,
       "via": "http",
       "tls_days_left": 46
@@ -46,7 +46,7 @@
       "30d": 96.432,
       "90d": 98.633
      },
-     "avg_ms_24h": 634
+     "avg_ms_24h": 631
     },
     {
      "id": "web-game",
@@ -54,9 +54,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798890353,
+      "ts": 1798890651,
       "ok": true,
-      "ms": 505,
+      "ms": 501,
       "err": null,
       "via": "http",
       "tls_days_left": 46
@@ -67,7 +67,7 @@
       "30d": 96.432,
       "90d": 98.605
      },
-     "avg_ms_24h": 862
+     "avg_ms_24h": 858
     },
     {
      "id": "web-console",
@@ -75,9 +75,9 @@
      "type": "http",
      "status": "up",
      "last": {
-      "ts": 1798890353,
+      "ts": 1798890651,
       "ok": true,
-      "ms": 516,
+      "ms": 653,
       "err": null,
       "via": "http",
       "tls_days_left": 46
@@ -88,7 +88,7 @@
       "30d": 96.432,
       "90d": 98.662
      },
-     "avg_ms_24h": 866
+     "avg_ms_24h": 863
     }
    ]
   },
@@ -101,17 +101,17 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798890453,
+      "ts": 1798890752,
       "ok": false,
-      "ms": 8003,
+      "ms": 8002,
       "err": "ICMP sans réponse",
       "via": "ping"
      },
      "uptime": {
       "24h": 0.0,
       "7d": 0.0,
-      "30d": 68.657,
-      "90d": 89.628
+      "30d": 68.643,
+      "90d": 89.624
      },
      "avg_ms_24h": 8002
     },
@@ -121,17 +121,17 @@
      "type": "ping",
      "status": "up",
      "last": {
-      "ts": 1798890389,
+      "ts": 1798890688,
       "ok": true,
-      "ms": 84,
+      "ms": 99,
       "err": null,
       "via": "ping→tcp_any"
      },
      "uptime": {
       "24h": 100.0,
-      "7d": 37.525,
+      "7d": 37.575,
       "30d": 79.158,
-      "90d": 93.047
+      "90d": 93.048
      },
      "avg_ms_24h": 117
     },
@@ -141,17 +141,17 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798890453,
+      "ts": 1798890752,
       "ok": false,
-      "ms": 8002,
+      "ms": 8001,
       "err": "ICMP sans réponse",
       "via": "ping"
      },
      "uptime": {
       "24h": 0.0,
       "7d": 0.0,
-      "30d": 68.366,
-      "90d": 88.976
+      "30d": 68.351,
+      "90d": 88.971
      },
      "avg_ms_24h": 8002
     },
@@ -161,7 +161,7 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798890453,
+      "ts": 1798890752,
       "ok": false,
       "ms": 8001,
       "err": "ICMP sans réponse",
@@ -170,8 +170,8 @@
      "uptime": {
       "24h": 0.0,
       "7d": 0.0,
-      "30d": 68.453,
-      "90d": 89.542
+      "30d": 68.439,
+      "90d": 89.538
      },
      "avg_ms_24h": 8002
     },
@@ -181,7 +181,7 @@
      "type": "ping",
      "status": "down",
      "last": {
-      "ts": 1798890453,
+      "ts": 1798890752,
       "ok": false,
       "ms": 8001,
       "err": "ICMP sans réponse",
@@ -190,8 +190,8 @@
      "uptime": {
       "24h": 0.0,
       "7d": 0.0,
-      "30d": 68.337,
-      "90d": 89.504
+      "30d": 68.322,
+      "90d": 89.5
      },
      "avg_ms_24h": 8002
     }
@@ -201,8 +201,8 @@
  "overall": "down",
  "global_uptime": {
   "24h": 55.556,
-  "7d": 48.369,
-  "30d": 82.078,
-  "90d": 93.918
+  "7d": 48.375,
+  "30d": 82.071,
+  "90d": 93.916
  }
 }
